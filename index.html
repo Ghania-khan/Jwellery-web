@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Royal Shine Jewellery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Three.js and GLTFLoader for 3D model -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+
+<body class="">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light glass sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Royal Shine Jewellery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="#services">Services</a></li> -->
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link position-relative" href="checkout.html"><i
+                                class="bi bi-cart-fill"></i> Cart <span id="cartBadge"
+                                class="badge bg-gold text-dark ms-1" style="font-size:0.6rem;">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Image Slider -->
+    <section class="image-slider">
+        <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                        class="d-block w-100" alt="Luxury Gold Jewelry">
+                    <div class="carousel-caption">
+                        <h5>Exquisite Gold Collection</h5>
+                        <p>Discover our premium gold jewelry pieces crafted with perfection.</p>
+                        <a href="products.html" class="btn btn-gold">Shop Now</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                        class="d-block w-100" alt="Diamond Rings">
+                    <div class="carousel-caption">
+                        <h5>Diamond Rings</h5>
+                        <p>Sparkle with our stunning diamond collection for every occasion.</p>
+                        <a href="products.html" class="btn btn-gold">Shop Now</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                        class="d-block w-100" alt="Silver Accessories">
+                    <div class="carousel-caption">
+                        <h5>Silver Accessories</h5>
+                        <p>Elegant silver pieces that add sophistication to your style.</p>
+                        <a href="products.html" class="btn btn-gold">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+
+
+    <header class="py-5 text-center">
+        <div class="container">
+            <h1 class="display-5">Featured Products</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pink blossom ring.jpeg" class="card-img-top" alt="Gold Necklace">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pink Blossom Ring</h5>
+                        <p class="card-text">$25</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Pink Blossom Ring',25,'Images/pink blossom ring.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/ring.jpeg" class="card-img-top" alt="Diamond Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pearl Tulip Wrap Ring</h5>
+                        <p class="card-text">$30</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Pearl Tulip Wrap Ring',30,'Images/ring.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/bracelet.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Rose Quartz Watch</h5>
+                        <p class="card-text">$45</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Rose Quartz Watch',45,'Images/bracelet.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/floral.jpeg" class="card-img-top" alt="Pearl Earrings">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Floral Vine Bracelet</h5>
+                        <p class="card-text">$20</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Floral Vine Bracelet',20,'Images/floral.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/earing.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Velvet Bow Dangle Earrings</h5>
+                        <p class="card-text">$35</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Velvet Bow Dangle Earrings',35,'Images/earing.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/necklace.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sakura Petal Statement Necklace</h5>
+                        <p class="card-text">$50</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Sakura Petal Statement Necklace',50,'Images/necklace.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/beaded braclete.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Frosted Rose Quartz Bead Bracelet</h5>
+                        <p class="card-text">$15</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Frosted Rose Quartz Bead Bracelet',15,'Images/beaded braclete.jpeg')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/sss.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Silver Infinity Flower Bangle</h5>
+                        <p class="card-text">$40</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Silver Infinity Flower Bangle',40,'Images/sss.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/zzzz.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Golden Wreath Bow Earrings</h5>
+                        <p class="card-text">$25</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Golden Wreath Bow Earrings',25,'Images/zzzz.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/jewl.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Butterfly Garden Link Bracelet</h5>
+                        <p class="card-text">$35</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Butterfly Garden Link Bracelet',35,'Images/jewl.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pic.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Crystal Dewdrop Floral Studs</h5>
+                        <p class="card-text">$30</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Crystal Dewdrop Floral Studs',30,'Images/pic.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pearl bracelet.jpg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Double-Layer Pearl Charm Bracelet</h5>
+                        <p class="card-text">$20</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Double-Layer Pearl Charm Bracelet',20,'Images/pearl bracelet.jpg')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- View All Products Section -->
+    <section class="view-all-section py-5">
+        <div class="container text-center">
+            <a href="products.html" class="btn-view-all">View All Products</a>
+        </div>
+    </section>
+
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get exclusive deals and updates delivered to your inbox</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" class="placehorlder" placeholder="Enter your email" required>
+                <button type="submit" class="subsbutton">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Customer Reviews</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial-box">
+                        <p>"Absolutely stunning quality. The necklace I bought for my wife was perfect."</p>
+                        <h6>- Sarah J.</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-box">
+                        <p>"Fast shipping and beautiful packaging. I will definitely be back."</p>
+                        <h6>- Michael T.</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-box">
+                        <p>"The customer service was exceptional. They helped me choose the perfect ring."</p>
+                        <h6>- Emily R.</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+<footer class="py-4">
+    <div class="container" style="max-width: 900px;">
+        <div class="row align-items-center">
+
+            <!-- Social Links -->
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p style="color: white;">Follow us:
+                <a href="#" class="text-gold me-2 glow-icon"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-gold me-2 glow-icon"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-gold me-2 glow-icon"><i class="bi bi-twitter"></i></a> </p>
+                <p class="mb-0">&copy; 2026 Royal Shine Jewelry</p>
+        
+            </div>
+
+            <!-- Working Hours -->
+            <div class="col-md-6 text-center text-md-end">
+                <p class="text-gold mb-1">Working Hours</p>
+                <p class="mb-0 text-light">Mon - Sat: 10:00 AM - 9:00 PM</p>
+                <p class="mb-0 text-light">Sunday: Closed</p>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+  
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

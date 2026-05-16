@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products - Royal Shine Jewelry</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="">
+    <nav class="navbar navbar-expand-lg navbar-light glass sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Royal Shine Jewellery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link position-relative" href="checkout.html"><i class="bi bi-cart-fill"></i> Cart <span id="cartBadge" class="badge bg-gold text-dark ms-1" style="font-size:0.6rem;">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 text-center">
+        <div class="container">
+            <h1 class="display-5">Our Collections</h1>
+            <p>Choose your favorite piece of jewelry.</p>
+        </div>
+    </header>
+
+
+
+    <main class="container">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/gold necklace 2.jpg"
+                        class="card-img-top" alt="Gold Necklace">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Gold Necklace</h5>
+                        <p class="card-text">$1,200</p>
+                        <button class="btn btn-gold" onclick="addToCart('Gold Necklace',1200,'product img/gold necklace 2.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/diamond ring 2.jpg"
+                        class="card-img-top" alt="Diamond Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Diamond Ring</h5>
+                        <p class="card-text">$3,500</p>
+                        <button class="btn btn-gold" onclick="addToCart('Diamond Ring',3500,'product img/diamond ring 2.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/silver braclets.jpg"
+                        class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Silver Bracelet</h5>
+                        <p class="card-text">$800</p>
+                        <button class="btn btn-gold" onclick="addToCart('Silver Bracelet',800,'Images/silver braclets.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pearl earings (1).jpg"
+                        class="card-img-top" alt="Pearl Earrings">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pearl Earrings</h5>
+                        <p class="card-text">$600</p>
+                        <button class="btn btn-gold" onclick="addToCart('Pearl Earrings',600,'Images/pearl earings (1).jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/silver baeded pandent necklace.jpg" class="card-img-top"
+                        alt="Silver Beaded Pendant Necklace">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Silver Beaded Chain</h5>
+                        <p class="card-text">$666</p>
+                        <button class="btn btn-gold" onclick="addToCart('Silver Beaded Chain',666,'product img/silver baeded pandent necklace.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/silver ring.jpg"
+                        class="card-img-top" alt="Silver Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Silver Ring</h5>
+                        <p class="card-text">$999</p>
+                        <button class="btn btn-gold" onclick="addToCart('Silver Ring',999,'product img/silver ring.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/pearl bracelet.jpg"
+                        class="card-img-top" alt="Pearl Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pearl Bracelet</h5>
+                        <p class="card-text">$1,999</p>
+                        <button class="btn btn-gold" onclick="addToCart('Pearl Bracelet',1999,'product img/pearl bracelet.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/bracelet.jpg"
+                        class="card-img-top" alt="Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Bracelet</h5>
+                        <p class="card-text">$599</p>
+                        <button class="btn btn-gold" onclick="addToCart('Bracelet',599,'product img/bracelet.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/women silver bracelet.jpg" class="card-img-top"
+                        alt="Women Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Women Silver Bracelet</h5>
+                        <p class="card-text">$2999</p>
+                        <button class="btn btn-gold" onclick="addToCart('Women Silver Bracelet',2999,'product img/women silver bracelet.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/silver sterlling bracelets.jpg" class="card-img-top"
+                        alt="Sterling Silver Bracelets">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sterling Silver Bracelets</h5>
+                        <p class="card-text">$299</p>
+                        <button class="btn btn-gold" onclick="addToCart('Sterling Silver Bracelets',299,'product img/silver sterlling bracelets.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/chain necklace for girls.jpg" class="card-img-top"
+                        alt="Chain Necklace for Women">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Chain Necklace for Women </h5>
+                        <p class="card-text">$399</p>
+                        <button class="btn btn-gold" onclick="addToCart('Chain Necklace for Women ',399,'product img/chain necklace for girls.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="product img/stainless steel earings.jpeg" class="card-img-top"
+                        alt="Stainless Steel Earrings">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Stainless Steel Earrings </h5>
+                        <p class="card-text">$499</p>
+                        <button class="btn btn-gold" onclick="addToCart('Stainless Steel Earrings',499,'product img/stainless steel earings.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <header class="py-5 text-center">
+        <div class="container">
+            <h1 class="display-5">Featured Products</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pink blossom ring.jpeg" class="card-img-top" alt="Gold Necklace">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pink Blossom Ring</h5>
+                        <p class="card-text">$25</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Pink Blossom Ring',25,'Images/pink blossom ring.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/ring.jpeg" class="card-img-top" alt="Diamond Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pearl Tulip Wrap Ring</h5>
+                        <p class="card-text">$30</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Pearl Tulip Wrap Ring',30,'Images/ring.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/bracelet.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Rose Quartz Watch</h5>
+                        <p class="card-text">$45</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Rose Quartz Watch',45,'Images/bracelet.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/floral.jpeg" class="card-img-top" alt="Pearl Earrings">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Floral Vine Bracelet</h5>
+                        <p class="card-text">$20</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Floral Vine Bracelet',20,'Images/floral.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/earing.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Velvet Bow Dangle Earrings</h5>
+                        <p class="card-text">$35</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Velvet Bow Dangle Earrings',35,'Images/earing.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/necklace.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sakura Petal Statement Necklace</h5>
+                        <p class="card-text">$50</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Sakura Petal Statement Necklace',50,'Images/necklace.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/beaded braclete.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Frosted Rose Quartz Bead Bracelet</h5>
+                        <p class="card-text">$15</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Frosted Rose Quartz Bead Bracelet',15,'Images/beaded braclete.jpeg')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/sss.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Silver Infinity Flower Bangle</h5>
+                        <p class="card-text">$40</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Silver Infinity Flower Bangle',40,'Images/sss.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/zzzz.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Golden Wreath Bow Earrings</h5>
+                        <p class="card-text">$25</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Golden Wreath Bow Earrings',25,'Images/zzzz.jpeg')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/jewl.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Butterfly Garden Link Bracelet</h5>
+                        <p class="card-text">$35</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Butterfly Garden Link Bracelet',35,'Images/jewl.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pic.jpeg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Crystal Dewdrop Floral Studs</h5>
+                        <p class="card-text">$30</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Crystal Dewdrop Floral Studs',30,'Images/pic.jpeg')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="Images/pearl bracelet.jpg" class="card-img-top" alt="Silver Bracelet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Double Layer Charm Bracelet</h5>
+                        <p class="card-text">$20</p>
+                        <button class="btn btn-gold"
+                            onclick="addToCart('Double Layer Charm Bracelet',20,'Images/pearl bracelet.jpg')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+<footer class="py-4">
+    <div class="container" style="max-width: 900px;">
+        <div class="row align-items-center">
+
+            <!-- Social Links -->
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p style="color: white;">Follow us:
+                <a href="#" class="text-gold me-2 glow-icon"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-gold me-2 glow-icon"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-gold me-2 glow-icon"><i class="bi bi-twitter"></i></a> </p>
+                <p class="mb-0">&copy; 2026 Royal Shine Jewelry</p>
+        
+            </div>
+
+            <!-- Working Hours -->
+            <div class="col-md-6 text-center text-md-end">
+                <p class="text-gold mb-1">Working Hours</p>
+                <p class="mb-0 text-light">Mon - Sat: 10:00 AM - 9:00 PM</p>
+                <p class="mb-0 text-light">Sunday: Closed</p>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+  
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
